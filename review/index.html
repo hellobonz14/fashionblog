@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!-- Bonnie Baskie 
+ Date: 04/13/2026
+ Final Project-->
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title> Fashionistas Blog </title>
+	<link rel="icon" href="../images/fashion.gif" type="image/x-icon">
+    <link rel="stylesheet" href="../styles/main.css">
+</head>
+<header>
+        <img src="../images/fashion.gif" alt="Fashion logo">
+        <h2>Fashionistas Blog</h2>
+        <h3>A One Stop Shop For Fashion Suggestions</h3>
+	</header>
+    <body> 
+        <nav id="nav_menu">
+    <ul>
+        <li><a href="../index.html">Home</a></li>
+
+     
+        <li class="has-submenu">
+            <a href="../casual/index.html">Casual <span class="triangle">&#9662;</span></a>
+            <ul>
+                <li><a href="../casual/casual women/index.html">Women's Casual</a></li>
+                <li><a href="../casual/casual men/index.html">Men's Casual </a></li>
+            </ul>
+        </li>
+        
+        <li><a href="../review/index.html" class="current">Review</a></li>
+    </ul>
+</nav>
+<main>
+    <section class="contact-section">
+  <h2>Contact Us</h2>
+
+  <p id="formMessage" class="success-message" style="display:none;">
+    Form successfully completed and submitted.
+  </p>
+
+  <form id="contactForm">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="phone">Number:</label>
+    <input type="tel" id="phone" name="phone" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <button type="submit">Submit</button>
+     
+  </form>
+
+  <p class="company-email">
+    Email us at:
+    <a href="mailto:fashionsuggestions@herz.com">fashionsuggestions@herz.com</a>
+  </p>
+</section>
+</body>
+</html>
